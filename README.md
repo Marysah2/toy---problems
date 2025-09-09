@@ -1,15 +1,32 @@
 # toy---problems
-Solutions to JavaScript toy problems: Grade Generator, Speed Detector, Net Salary Calculator.
 
-## Requirements
-- Node.js installed
-- Install readline-sync package:
-  ```bash
-  npm install readline-sync
-  ```
+## Description
+This repository contains beginner-friendly solutions to three JavaScript toy problems:
+- Grade Generator
+- Speed Detector
+- Net Salary Calculator
 
-## How to Run
-Open your terminal in this folder and run any script with Node.js:
+## Project Setup
+1. Make sure you have [Node.js](https://nodejs.org/) installed.
+2. Install the required package by running:
+   ```bash
+   npm install readline-sync
+   ```
+3. Run any script using Node.js:
+   ```bash
+   node Gradegenerator.js
+   node Speeddetector.js
+   node Netsalarycalcular.js
+   ```
+
+## Author
+Marysah2
+
+## License
+This project is licensed under the MIT License.
+
+---
+See below for instructions on running each script and what they do.
 
 ### 1. Grade Generator
 ```bash
