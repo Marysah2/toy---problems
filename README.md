@@ -20,7 +20,7 @@ This repository contains beginner-friendly solutions to three JavaScript toy pro
    ```
 
 ## Author
-Marysah2
+Marysah
 
 ## License
 This project is licensed under the MIT License.

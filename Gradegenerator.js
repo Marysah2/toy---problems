@@ -1,7 +1,4 @@
-// Student Grade Generator (Simple Version)
-// This program gives a grade based on student marks.
-// Author: Marysah2
-// License: MIT
+
 
 const readline = require('readline-sync'); // Import package for user input
 const marks = parseFloat(readline.question('Enter student marks (0-100): ')); // Get marks from user

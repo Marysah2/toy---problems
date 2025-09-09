@@ -1,7 +1,4 @@
-// Net Salary Calculator (Simple Version)
-// This program calculates your net salary in Kenya.
-// Author: Marysah2
-// License: MIT
+
 
 // Function to calculate PAYE (tax) using simple if/else
 function calculatePAYE(taxableIncome) {

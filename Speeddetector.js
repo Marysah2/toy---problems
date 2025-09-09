@@ -1,8 +1,3 @@
-// Speed Detector (Simple Version)
-// This program checks your speed and gives demerit points if needed.
-// Author: Marysah2
-// License: MIT
-
 const readline = require('readline-sync'); // Import package for user input
 const speed = parseFloat(readline.question('Enter car speed (km/h): ')); // Get speed from user
 
